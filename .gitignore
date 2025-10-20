@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.pdb
+
+# Node / Chromium
+.local-chromium/
+node_modules/
+
+# Rider
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
